@@ -1,2 +1,4 @@
 ФИО: Екатерина Шувалова
 Full name:Ekaterina Shuvalova
+Специальность: Информационные системы и программирование
+Specialty: Information Systems and Programming
